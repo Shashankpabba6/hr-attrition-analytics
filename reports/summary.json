@@ -1,0 +1,124 @@
+{
+  "headcount": 2302,
+  "vol_attrition_12m": 0.1197,
+  "leavers_12m": 266,
+  "replacement_cost_lakh": 3314.4946177237184,
+  "retained_12m": 0.9380424577542045,
+  "retained_24m": 0.8390423177904619,
+  "logrank": {
+    "chi2": 16.957777574080772,
+    "p": 0.00020780949506829448
+  },
+  "odds_ratios": [
+    {
+      "factor": "engagement_low_(<3)",
+      "odds_ratio": 2.152,
+      "lo": 1.758,
+      "hi": 2.619,
+      "prevalence": 0.114
+    },
+    {
+      "factor": "compa_ratio_below_0.9",
+      "odds_ratio": 1.873,
+      "lo": 1.574,
+      "hi": 2.26,
+      "prevalence": 0.125
+    },
+    {
+      "factor": "newer_hire_no_survey_yet",
+      "odds_ratio": 1.686,
+      "lo": 1.412,
+      "hi": 2.008,
+      "prevalence": 0.291
+    },
+    {
+      "factor": "sales_or_cs",
+      "odds_ratio": 1.32,
+      "lo": 1.143,
+      "hi": 1.521,
+      "prevalence": 0.265
+    },
+    {
+      "factor": "no_promo_36m",
+      "odds_ratio": 1.252,
+      "lo": 1.065,
+      "hi": 1.502,
+      "prevalence": 0.282
+    },
+    {
+      "factor": "manager_changed_6m",
+      "odds_ratio": 1.247,
+      "lo": 0.974,
+      "hi": 1.515,
+      "prevalence": 0.092
+    },
+    {
+      "factor": "tenure_12_24m",
+      "odds_ratio": 1.222,
+      "lo": 1.003,
+      "hi": 1.444,
+      "prevalence": 0.178
+    },
+    {
+      "factor": "female",
+      "odds_ratio": 1.194,
+      "lo": 1.03,
+      "hi": 1.376,
+      "prevalence": 0.265
+    },
+    {
+      "factor": "rating_low_(<=2)",
+      "odds_ratio": 0.897,
+      "lo": 0.75,
+      "hi": 1.05,
+      "prevalence": 0.216
+    },
+    {
+      "factor": "remote",
+      "odds_ratio": 0.704,
+      "lo": 0.541,
+      "hi": 0.899,
+      "prevalence": 0.103
+    }
+  ],
+  "pay": {
+    "n": 2302,
+    "raw_gap": -0.16036937109504723,
+    "raw_ci": [
+      -0.20480296814242516,
+      -0.11345293713119253
+    ],
+    "adjusted_gap": -0.015469599185848892,
+    "adjusted_ci": [
+      -0.023996930881126755,
+      -0.006867764255753528
+    ],
+    "adjusted_p": 0.00045214867415908417,
+    "female_share_by_level": {
+      "L1": 0.342,
+      "L2": 0.303,
+      "L3": 0.262,
+      "L4": 0.224,
+      "L5": 0.204,
+      "L6": 0.153
+    },
+    "female_share": 0.26715899218071243
+  },
+  "manager_outliers": [
+    {
+      "manager_id": 26,
+      "reports": 51,
+      "leavers": 15,
+      "rate": 0.294,
+      "outlier": true
+    },
+    {
+      "manager_id": 56,
+      "reports": 56,
+      "leavers": 15,
+      "rate": 0.268,
+      "outlier": true
+    }
+  ],
+  "base_12m_leave_rate": 0.12595173570783327
+}
